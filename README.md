@@ -1,4 +1,5 @@
 ##BUSINESS REQUIREMENTS##
+
 Through This power bi-driven Analysis,Adidas aims to empower decision-makers with data driven
  Insights,fostering strategic growth and competitiveness in the dynamic sports and athletic industry
 Enhanced understanding of sales dynamics and performance drivers.
@@ -7,7 +8,9 @@ Insights into product performance,aiding in inventory and marketing decisions.
 Informed pricing and marketing strategies for improved profitability.
 Actionable recommendations for optimizing sales and profit across various dimensions.
 Problem statement
+
 ##Kpi’s (key point indicators)##
+
 1.Total sales analysis:
 	understand the overall sales performance of adidas over time
 2.Profitability analysis:
@@ -17,7 +20,9 @@ Problem statement
 4.Pricing strategy:
 	Determine the total unit to assess the pricing strategy
 5.Margin analysis:	Evaluate the average margin to understand the overall profitability of sale
+
 ##Problem statement##
+
 1.Area chart (total sale by month):
 	Visualize the monthaly distribution of sale to identify peak periods
 2.Treemap chart (total sales by top state):
@@ -28,5 +33,4 @@ Problem statement
 	Analyze the sales distribution among various adidas products using a bar chart
 5.Bar chart (total sale by retailer):
 	Visualize the contribution of different retailers to total sale using bar chart
-  
 
